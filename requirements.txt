@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+elasticsearch==7.17.9
+redis
+httpx
+pydantic
+python-dotenv
+transformers
+sentence-transformers
+uvloop
+aiohttp
